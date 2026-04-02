@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LegalEase Pakistan</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f6f8;
+    }
+
+    header {
+      background-color: #0a3d62;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #1e5f8a;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    #chatbox {
+      width: 100%;
+      height: 150px;
+    }
+
+    button {
+      background-color: #0a3d62;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background: #0a3d62;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>LegalEase Pakistan 🇵🇰</h1>
+  <p>Your Legal Guide Made Simple</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#learn">Learn Law</a>
+  <a href="#lawyers">Find Lawyers</a>
+  <a href="#report">Report Cybercrime</a>
+</nav>
+
+<section id="home">
+  <div class="card">
+    <h2>Ask AI Legal Assistant 🤖</h2>
+    <textarea id="chatbox" placeholder="Ask your legal question..."></textarea><br><br>
+    <button onclick="askAI()">Ask</button>
+    <p id="response"></p>
+  </div>
+</section>
+
+<section id="learn">
+  <div class="card">
+    <h2>📚 Learn Your Rights</h2>
+    <p>• What to do if police stops you</p>
+    <p>• Tenant rights in Pakistan</p>
+    <p>• Cybercrime laws explained</p>
+  </div>
+</section>
+
+<section id="lawyers">
+  <div class="card">
+    <h2>⚖️ Find a Lawyer</h2>
+    <p>Search lawyers by city (Coming Soon)</p>
+  </div>
+</section>
+
+<section id="report">
+  <div class="card">
+    <h2>🚨 Report Cybercrime</h2>
+    <p>
+      Visit 
+      <a href="https://fia.gov.pk" target="_blank">FIA Official Website</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 LegalEase Pakistan</p>
+</footer>
+
+<script>
+function askAI() {
+  let question = document.getElementById("chatbox").value;
+  let response = document.getElementById("response");
+
+  if(question.trim() === "") {
+    response.innerText = "Please enter a question.";
+  } else {
+    response.innerText = "AI feature coming soon... (Backend needed)";
+  }
+}
+</script>
+
+</body>
+</html>
